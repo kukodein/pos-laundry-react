@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 160 20% 97%;
+    --foreground: 192 41% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 192 41% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 192 41% 12%;
+
+    --primary: 178 76% 27%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 160 15% 94%;
+    --secondary-foreground: 192 41% 12%;
+
+    --muted: 160 15% 94%;
+    --muted-foreground: 184 9% 39%;
+
+    --accent: 30 85% 65%;
+    --accent-foreground: 25 60% 18%;
+
+    --destructive: 0 59% 61%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 153 43% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 30 85% 65%;
+    --warning-foreground: 25 60% 18%;
+
+    --border: 168 12% 88%;
+    --input: 168 12% 88%;
+    --ring: 178 76% 27%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 192 41% 12%;
+    --sidebar-primary: 178 76% 27%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 160 20% 95%;
+    --sidebar-accent-foreground: 192 41% 12%;
+    --sidebar-border: 168 12% 88%;
+    --sidebar-ring: 178 76% 27%;
+
+    --frame-max-width: 860px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-muted text-foreground font-sans antialiased;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
